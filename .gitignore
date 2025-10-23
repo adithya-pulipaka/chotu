@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+.env
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.cache/
+build/
+dist/
+*.egg-info/
+
+# ADK Specific
+# Logs and other generated output
+logs/
+*.log
+adk_output/
+adk_data/
+
+# Configuration files that might contain sensitive information or local settings
+config.local.py
+*.yaml.local
+*.json.local
+
+# Virtual environment created by ADK or user
+# If your virtual environment is named differently, adjust this.
+adk_env/
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Operating System Files
+.DS_Store
+Thumbs.db
